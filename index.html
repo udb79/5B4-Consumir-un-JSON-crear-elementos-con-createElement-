@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style type="text/css">
+
+        body {
+            padding: 10px;
+            font-family: Arial, sans-serif;
+        }
+        li {
+            padding: 5px;
+            margin-bottom: 5px;
+        }
+
+    </style>
+
+</head>
+<body>
+    
+    <ol id="lista"></ol>
+
+    <script type="text/javascript">
+
+        fetch('bmcaserio.json')
+            .then(response => response.json())
+            .then(equipo => {
+
+                for( jugador of equipo.jugadores ){
+
+                    listaJugadores = document.createElement("li");
+                    listaJugadores.innerHTML = jugador.nombre + " (" + jugador.dorsal + ") " + jugador.posicion;
+
+                    if( jugador.posicion == "Portero" ){
+                        listaJugadores.setAttribute("style", "color: blue;");
+                    }
+                    else {
+                        listaJugadores.setAttribute("style", "color: black;");
+                    }
+
+                    document.getElementById("lista").appendChild(listaJugadores)
+
+                }
+
+            });
+
+    </script>
+
+</body>
+</html>

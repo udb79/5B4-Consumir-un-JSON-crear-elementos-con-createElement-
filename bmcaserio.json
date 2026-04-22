@@ -1,0 +1,125 @@
+{
+    "nombre": "BM Caserio",
+    "jugadores" : [
+        {
+            "dorsal": 1,
+            "nombre": "Santiago Giovanola",
+            "posicion": "Portero"
+        },
+        {
+            "dorsal": 12,
+            "nombre": "Fernando Romero Rodríguez",
+            "posicion": "Portero"
+        },
+        {
+            "dorsal": 33,
+            "nombre": "Konstantinos Kotanidis",
+            "posicion": "Portero"
+        },
+        {
+            "dorsal": 41,
+            "nombre": "Álvaro Morales López Francia",
+            "posicion": "Portero"
+        },
+        {
+            "dorsal": 3,
+            "nombre": "Sergi Mach Eijo",
+            "posicion": "Central"
+        },
+        {
+            "dorsal": 23,
+            "nombre": "Ángel Pérez de Inestrosa Palomares",
+            "posicion": "Central"
+        },
+        {
+            "dorsal": 6,
+            "nombre": "Guilherme Linhares de Souza",
+            "posicion": "Lateral Derecho"
+        },
+        {
+            "dorsal": 9,
+            "nombre": "Alonso Moreno Guirao",
+            "posicion": "Lateral Derecho"
+        },
+        {
+            "dorsal": 27,
+            "nombre": "Pablo Emanuel Mínguez",
+            "posicion": "Lateral Derecho"
+        },
+        {
+            "dorsal": 22,
+            "nombre": "Javier Domingo Asensi",
+            "posicion": "Lateral Izquierdo"
+        },
+        {
+            "dorsal": 25,
+            "nombre": "Carlos Ocaña Matas",
+            "posicion": "Lateral Izquierdo"
+        },
+        {
+            "dorsal": 88,
+            "nombre": "Juan Federico Gull",
+            "posicion": "Lateral Izquierdo"
+        },
+        {
+            "dorsal": 5,
+            "nombre": "Franco Mendive",
+            "posicion": "Extremo Izquierdo"
+        },
+        {
+            "dorsal": 28,
+            "nombre": "Sergio López García",
+            "posicion": "Extremo Izquierdo"
+        },
+        {
+            "dorsal": 31,
+            "nombre": "Hugo Poladura Arroyo",
+            "posicion": "Extremo Izquierdo"
+        },
+        {
+            "dorsal": 15,
+            "nombre": "Daniel Palomeque Juárez",
+            "posicion": "Extremo Derecho"
+        },
+        {
+            "dorsal": 19,
+            "nombre": "Adrián Trancón Ávila",
+            "posicion": "Extremo Derecho"
+        },
+        {
+            "dorsal": 77,
+            "nombre": "Sergio Casares Mingo",
+            "posicion": "Extremo Derecho"
+        },
+        {
+            "dorsal": 7,
+            "nombre": "Juan Manuel Lumbreras Ruíz",
+            "posicion": "Pivote"
+        },
+        {
+            "dorsal": 10,
+            "nombre": "Jorge Romanillos Calvo",
+            "posicion": "Pivote"
+        },
+        {
+            "dorsal": 20,
+            "nombre": "Pedro Sosa Daitx",
+            "posicion": "Pivote"
+        },
+        {
+            "dorsal": 34,
+            "nombre": "Sergio Sánchez Sánchez",
+            "posicion": "Pivote"
+        },
+        {
+            "dorsal": 82,
+            "nombre": "José Andrés Torres",
+            "posicion": "Pivote"
+        },
+        {
+            "dorsal": 99,
+            "nombre": "Omar Sherif",
+            "posicion": "Pivote"
+        }
+    ]        
+}
